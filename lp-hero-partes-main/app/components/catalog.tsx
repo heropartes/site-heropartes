@@ -49,15 +49,15 @@ export function Catalog() {
           data-reveal
           size="lg"
           onClick={() => {
-            window.gtag?.("event", "click_revendedor", {
-              event_category: "loja_online_btn",
-              event_label: "User clicked on Loja Online para Distribuidores button",
+            window.gtag?.("event", "click_portal", {
+              event_category: "btn_portal_mecanicos",
+              event_label: "User clicked on -Faça parte do grupo exclusivo para mecânicos- button",
             });
             window.open("https://portal.heropartes.com.br/", "_blank");
           }}
           className="mt-10 bg-brand-yellow text-brand-green-deep hover:bg-brand-yellow-soft font-semibold"
         >
-          Loja Online para Distribuidores <ExternalLink className="ml-2 h-4 w-4" />
+          Faça parte do grupo exclusivo para mecânicos <ExternalLink className="ml-2 h-4 w-4" />
         </Button>
       </div>
     </section>

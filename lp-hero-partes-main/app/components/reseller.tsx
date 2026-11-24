@@ -25,7 +25,7 @@ import { use } from "react";
                 event_category: "resselert_btn",
                 event_label: "User clicked on Seja um Revendedor Hero button",
               });
-              window.open("https://portal.heropartes.com.br/", "_blank");
+              window.open("https://catalogo.heropartes.net/solicitar-acesso", "_blank");
             }}
             className="mt-7 bg-brand-yellow text-brand-green-deep hover:bg-brand-yellow-soft font-semibold"
           >

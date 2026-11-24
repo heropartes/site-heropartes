@@ -37,7 +37,7 @@ const questions = [
   {
     q: "Como posso me tornar um revendedor da Hero Partes?",
     a: [
-      "Para revender nossos produtos, basta realizar o cadastro em nosso [portal B2B](https://portal.heropartes.com.br/). Após a análise cadastral, você terá acesso ao catálogo e às condições comerciais.",
+      "Para revender nossos produtos, basta fazer a [solicitação de acesso](https://catalogo.heropartes.net/solicitar-acesso). Após a análise cadastral, você terá acesso ao catálogo e às condições comerciais.",
     ],
   },
   {
@@ -91,7 +91,7 @@ const questions = [
   {
     q: "A Hero Partes atende revendedores e autopeças?",
     a: [
-      "Sim. Temos um [portal B2B](https://portal.heropartes.com.br/) exclusivo para lojas de autopeças e distribuidores do setor automotivo.",
+      "Sim. Temos um canal exclusivo para lojas de autopeças e distribuidores do setor automotivo: basta fazer a [solicitação de acesso](https://catalogo.heropartes.net/solicitar-acesso).",
     ],
   },
   {

@@ -5,6 +5,32 @@ import { useEffect, useState } from "react";
 const BUTTON =
   "rounded-lg bg-brand-yellow px-4 py-2 text-sm font-semibold text-brand-green-deep shadow-[0_4px_14px_rgba(0,0,0,0.35)] transition-colors hover:bg-brand-yellow-soft";
 
+// Botões amarelos do menu; os primeiros só aparecem em telas mais largas,
+// onde cabem ao lado dos links.
+const BUTTONS = [
+  {
+    label: "Portal Aplicadores Hero",
+    href: "https://portal.heropartes.com.br/",
+    visibility: "hidden whitespace-nowrap xl:inline-block",
+    event: "click_portal",
+    category: "btn_portal_header",
+  },
+  {
+    label: "Seja um Revendedor Hero",
+    href: "https://catalogo.heropartes.net/solicitar-acesso",
+    visibility: "hidden whitespace-nowrap lg:inline-block",
+    event: "click_revendedor",
+    category: "resselert_header_link",
+  },
+  {
+    label: "Catálogo Online",
+    href: "https://catalogo.heropartes.net/",
+    visibility: "",
+    event: "click_catalog",
+    category: "btn_catalog_header",
+  },
+];
+
 export function Header() {
   // Sobre o banner o menu é transparente; ao descer a página, fica verde.
   const [scrolled, setScrolled] = useState(false);
@@ -49,34 +75,23 @@ export function Header() {
           ))}
         </nav>
         <div className="flex items-center gap-3">
-          <a
-            href="https://portal.heropartes.com.br/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className={`hidden whitespace-nowrap lg:inline-block ${BUTTON}`}
-            onClick={() => {
-              window.gtag?.("event", "click_revendedor", {
-                event_category: "resselert_header_link",
-                event_label: "User clicked on -Seja um Revendedor Hero- header button",
-              });
-            }}
-          >
-            Seja um Revendedor Hero
-          </a>
-          <a
-            href="https://catalogo.heropartes.net/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className={BUTTON}
-            onClick={() => {
-              window.gtag?.("event", "click_catalog", {
-                event_category: "btn_catalog_header",
-                event_label: "User clicked on -Catálogo Online- header button",
-              });
-            }}
-          >
-            Catálogo Online
-          </a>
+          {BUTTONS.map((b) => (
+            <a
+              key={b.label}
+              href={b.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={[b.visibility, BUTTON].filter(Boolean).join(" ")}
+              onClick={() => {
+                window.gtag?.("event", b.event, {
+                  event_category: b.category,
+                  event_label: `User clicked on -${b.label}- header button`,
+                });
+              }}
+            >
+              {b.label}
+            </a>
+          ))}
         </div>
       </div>
       <div className="scroll-progress absolute bottom-0 left-0 h-0.5 w-full origin-left bg-brand-yellow" />

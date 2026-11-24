@@ -90,7 +90,7 @@ export function Footer() {
         </div>
         <div className="space-y-6">
           <a
-            href="https://portal.heropartes.com.br/"
+            href="https://catalogo.heropartes.net/solicitar-acesso"
             target="_blank"
             rel="noopener noreferrer"
             className="group block"
