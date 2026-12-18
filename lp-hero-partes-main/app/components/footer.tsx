@@ -85,8 +85,7 @@ export function Footer() {
               suporte2@heropartes.com.br
             </a>
           </p>
-          <p>Seg à Qui - 7h30 às 17h30</p>
-          <p>Sex - 7h30 às 16h30</p>
+          <p>Seg a Sex - 8h00 às 17h24</p>
         </div>
         <div className="space-y-6">
           <a
